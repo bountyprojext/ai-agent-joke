@@ -1,0 +1,1 @@
+{"description":"One-line AI agent joke for the make.fun bounty One-Liner Open: The Funniest AI Agent Joke.","license":"MIT","name":"ai-agent-joke","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
